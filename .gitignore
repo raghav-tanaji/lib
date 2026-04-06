@@ -1,0 +1,52 @@
+# Secrets and credentials
+*.key
+*.pem
+*.token
+.env
+.env.*
+credentials.json
+secrets.json
+
+# API tokens and keys
+*_token.txt
+*_key.txt
+*_secret.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Model weights and large files
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+
+# Data and reports
+*.csv
+*.txt
+!requirements.txt
+!README.txt

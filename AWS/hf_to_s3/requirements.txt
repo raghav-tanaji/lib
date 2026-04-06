@@ -1,0 +1,7 @@
+# Core dependencies for HF to S3 transfer
+huggingface_hub[cli]>=0.20.0
+awscli>=1.32.0
+
+# Optional: Install for 5-10x faster downloads of large models
+# Uncomment the line below if you want ultra-fast downloads: 
+hf_transfer>=0.1.5
